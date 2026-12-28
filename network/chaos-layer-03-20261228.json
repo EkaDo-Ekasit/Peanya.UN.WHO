@@ -1,0 +1,112 @@
+{
+  "schema": "nebula.repository-chaos-layer.v2",
+  "generated_at": "2026-12-28",
+  "node": {
+    "id": "repo-057",
+    "repository": "EkaDo-Ekasit/Peanya.UN.WHO"
+  },
+  "topology": {
+    "mode": "DETERMINISTIC_SIMULATED",
+    "offsets": [
+      1,
+      7,
+      13,
+      29,
+      43,
+      61,
+      79,
+      97
+    ]
+  },
+  "references": [
+    {
+      "repository": "EkaDo-Ekasit/Box",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Track",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/HashAudit",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-Cancer",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/O",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Neurex",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Wizard-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Android-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/UN.wHO.PEAnYa",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/UN",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Biosync-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/D.BD.P.",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Mustang-",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Era-mitrochondial",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Suit",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    },
+    {
+      "repository": "EkaDo-Ekasit/Copy-Box",
+      "relation": "SIMULATED_CHAOS_LINK",
+      "executable": false
+    }
+  ],
+  "reference_count": 16,
+  "safety": {
+    "executable": false,
+    "creates_imports": false,
+    "creates_webhooks": false,
+    "creates_workflows": false,
+    "auto_merge": false,
+    "auto_deploy": false
+  }
+}
